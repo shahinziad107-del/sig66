@@ -1,0 +1,5 @@
+{
+  "name": "Nova Chat AI",
+  "description": "A premium, dark-themed AI chat interface powered by Gemini 2.5 Flash, featuring a responsive sidebar, streaming responses, and a modern UI.",
+  "requestFramePermissions": []
+}
